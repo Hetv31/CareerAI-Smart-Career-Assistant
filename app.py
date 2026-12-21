@@ -129,7 +129,7 @@ if page == "Dashboard":
     with col1:
          st.metric(
             "Available Job Records",
-            20,000"
+            "20,000"
         )
 
     with col2:
