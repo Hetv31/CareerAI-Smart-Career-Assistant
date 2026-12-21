@@ -129,7 +129,7 @@ if page == "Dashboard":
     with col1:
          st.metric(
             "Available Job Records",
-            f"{len(jobs_df):,}"
+            20,000"
         )
 
     with col2:
